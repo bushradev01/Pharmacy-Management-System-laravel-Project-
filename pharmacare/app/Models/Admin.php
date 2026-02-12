@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Foundation\Auth\User as Authenticatable;
+use Illuminate\Notifications\Notifiable;
+
+class Admin extends Authenticatable
+{
+    use Notifiable;
+
+    protected $table = 'admin';
+
+    protected $fillable = [
+    'Full_name',
+    'License_number',
+    'Address',
+    'Phone_number',
+    'Role',
+    'Password',
+    'Email',
+    'Username',
+    'Cnic',
+];
+
+    protected $hidden = ['Password'];
+}
